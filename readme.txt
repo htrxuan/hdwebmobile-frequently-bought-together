@@ -1,8 +1,8 @@
 === HDWebmobile Frequently Bought Together ===
 Contributors: htrxuan
 Donate link: https://paypal.me/htrxuan/20
-Tags: woocommerce, frequently bought together, cross-sell, upsell, bundle
-Requires at least: 6.9
+Tags: frequently bought together, upsell, cross sell, product recommendations, related products
+Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.1
@@ -10,7 +10,7 @@ Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-An Amazon-style "Frequently Bought Together" widget for WooCommerce. Add several related products to cart in one click.
+Boost average order value with a Frequently Bought Together widget that adds several products to the cart in one click via the Store API.
 
 == Description ==
 
@@ -24,7 +24,7 @@ HDWebmobile Frequently Bought Together shows a widget on the product page with t
 * A dedicated Gutenberg block for placing the widget on block-based single-product templates, alongside the classic hook that covers classic themes automatically
 * Works for guests and logged-in shoppers alike
 
-= Limitations (please read before installing) =
+= Scope & Limitations =
 * Simple products only — both the product the widget appears on and the companion products it suggests must be simple products. Variable, grouped, and external products can't be picked as companions, and the widget doesn't appear on their own pages either, since an "Add all to cart" click needs a concrete product with no variation to resolve
 * Manual curation only — you pick up to 4 companion products per product yourself; there's no automatic "customers who bought this also bought" suggestion engine based on order history in this version
 * No bundle-discount pricing — every item is added at its normal price; if you want a bundle with its own discounted price, see our HDWebmobile Mix & Match Bundles plugin instead
@@ -33,13 +33,27 @@ HDWebmobile Frequently Bought Together shows a widget on the product page with t
 If it helps your site, please consider [leaving an honest review on WordPress.org](https://wordpress.org/support/plugin/hdwebmobile-frequently-bought-together/reviews/#new-post) -- it helps other WordPress users find it. Found a problem or have an idea? Please [open a support topic](https://wordpress.org/support/plugin/hdwebmobile-frequently-bought-together/) first so it can be fixed.
 
 = Need help with your store? =
-This plugin is made by [HD Web Mobile](https://hdwebmobile.com/), a small WordPress and WooCommerce studio. If you'd like it set up or customised for your site, or your site has a speed, checkout or PHP update problem, there are [fixed-price fixes and custom work](https://hdwebmobile.com/pricing/). Questions about the plugin itself are always answered for free here in the support forum. To find out quickly when an update breaks your checkout, there is also [Store Guardian](https://hdwebmobile.com/plugins/hdwebmobile-store-guardian/), a paid plugin that places a test order every hour.
+This plugin is made by [HD Web Mobile](https://hdwebmobile.com/), a small WordPress and WooCommerce studio. If you'd like it set up or customised for your site, or your site has a speed, checkout or PHP update problem, there are [fixed-price fixes and custom work](https://hdwebmobile.com/pricing/). Questions about the plugin itself are always answered for free here in the support forum.
 
 == Installation ==
 
 1. Upload the plugin files to the `/wp-content/plugins/hdwebmobile-frequently-bought-together` directory, or install the plugin through the WordPress plugins screen directly.
 2. Activate the plugin through the 'Plugins' screen in WordPress. WooCommerce must already be installed and active.
 3. Edit a simple product, open the new "Frequently Bought Together" tab in Product Data, and pick up to 4 companion products.
+
+== Frequently Asked Questions ==
+
+= Does it work with High-Performance Order Storage (HPOS)? =
+Yes. The plugin declares HPOS compatibility and uses the WooCommerce order API, so it works with both HPOS and the older posts-based order storage.
+
+= Does it work with the block-based Cart and Checkout? =
+Yes. Products are added through WooCommerce's Store API and the Mini-Cart block updates without a page reload. It also works with the classic cart.
+
+= Will it work with my theme? =
+Classic themes get the widget automatically on the product page. On block themes, add the plugin's own block to your single-product template.
+
+= Does it send data to external services? =
+No. It makes no remote requests and includes no tracking. Everything stays on your site.
 
 == How to Use ==
 
